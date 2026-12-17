@@ -1,0 +1,38 @@
+{
+  "schema": "xiaoyu-public-evidence-manifest/v1",
+  "entry": "Day 286",
+  "day": 286,
+  "date": "2026-12-17",
+  "status": "active",
+  "generated_at": "2026-12-17T23:30:54+0800",
+  "public_summary_file": "daily/day_286.md",
+  "private_blackbox_sha256": "47e438fc4d18149bf826f927b47b92bff94ceaf66ba8112f38038e80da37166e",
+  "previous_manifest_sha256": "26049ed74a56df24f3a1726d33b5a230fb4cb742fc1fb50f77f35b9e062342f8",
+  "public_counts": {
+    "heartbeat_seen": true,
+    "tick_count_today": 54,
+    "autonomous_actions": 685,
+    "complete_chains": 685,
+    "broken_chains": 0,
+    "receipts_found": 175,
+    "ghost_actions": 1081,
+    "gate_bypass_detected": 0,
+    "repair_jobs": 0,
+    "verify_passed": 0,
+    "verify_missing": 0,
+    "total_events": 2828,
+    "anomaly_count": 0
+  },
+  "disclosure_boundary": [
+    "no_internal_code",
+    "no_prompts",
+    "no_credentials",
+    "no_private_memory",
+    "no_raw_state",
+    "no_control_channels",
+    "no_security_gate_details",
+    "no_thresholds",
+    "no_local_paths",
+    "no_full_audit_logs"
+  ]
+}
