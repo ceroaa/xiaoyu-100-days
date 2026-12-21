@@ -198,6 +198,7 @@ audit logs.
 | Day 287 | 2026-12-18 | [day_287.md](daily/day_287.md) | [manifest](manifests/day_287_manifest.json) | [sha256](hashes/day_287.sha256) | Git history |
 | Day 288 | 2026-12-19 | [day_288.md](daily/day_288.md) | [manifest](manifests/day_288_manifest.json) | [sha256](hashes/day_288.sha256) | Git history |
 | Day 289 | 2026-12-20 | [day_289.md](daily/day_289.md) | [manifest](manifests/day_289_manifest.json) | [sha256](hashes/day_289.sha256) | Git history |
+| Day 290 | 2026-12-21 | [day_290.md](daily/day_290.md) | [manifest](manifests/day_290_manifest.json) | [sha256](hashes/day_290.sha256) | Git history |
 | Day 75 | 2026-05-20 | [day_75.md](daily/day_75.md) | [manifest](manifests/day_75_manifest.json) | [sha256](hashes/day_75.sha256) | Git history |
 | Day 76 | 2026-05-21 | [day_76.md](daily/day_76.md) | [manifest](manifests/day_76_manifest.json) | [sha256](hashes/day_76.sha256) | Git history |
 | Day 77 | 2026-05-22 | [day_77.md](daily/day_77.md) | [manifest](manifests/day_77_manifest.json) | [sha256](hashes/day_77.sha256) | Git history |
